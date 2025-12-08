@@ -1,6 +1,19 @@
-# Get There as Fast as Possible (Java)
+# AutoSortingArray (Java)
 
-You can find the instructions for this lab at [More Than Equations][more-than-equations]. Create a new repository on GitHub to house your code. Be sure to make the repository public so that I can view and grade it.
+##
+Sorting Over Given Input Size Benchmark Table
+<img width="559" height="67" alt="image" src="https://github.com/user-attachments/assets/7ea8745d-62ea-440e-8c65-424fb56883aa" />
+
+## Sorting Over Given Input Size Visual
+<img width="451" height="279" alt="image" src="https://github.com/user-attachments/assets/09a2a097-b2aa-40c3-a9cf-3d7c16183c0a" />
+
+
+## Cost of Insertion (Maintaining a Sorted Structure) Benchmark Table
+<img width="750" height="72" alt="image" src="https://github.com/user-attachments/assets/cbefdbdb-71d0-4cf6-96c8-ddb7d110c16f" />
+
+## Cost of Insertion (Maintaining a Sorted Structure) Visual
+<img width="512" height="315" alt="image" src="https://github.com/user-attachments/assets/f137b52a-e7ae-4e71-8750-4dc08d28b4f7" />
+
 
 We will use [Gradle][gradle] to automate common development tasks, [JUnit][junit] for unit testing, and [JMH][jmh] for benchmarking.
 
