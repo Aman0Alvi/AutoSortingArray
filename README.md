@@ -12,6 +12,7 @@
 ## Sorting Over Given Input Size Benchmark Table
 <img width="559" height="67" alt="image" src="https://github.com/user-attachments/assets/7ea8745d-62ea-440e-8c65-424fb56883aa" />
 
+
 We will use [Gradle][gradle] to automate common development tasks, [JUnit][junit] for unit testing, and [JMH][jmh] for benchmarking.
 
 ## Building the App
